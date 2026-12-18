@@ -1,0 +1,3 @@
+﻿config_name,chunk_size,chunk_overlap,num_chunks,recall@1 (%),recall@3 (%),recall@5 (%),valid_citation_rate (%),citation_match_retrieved_rate (%),keyword_match_rate (%),out_of_doc_refusal_rate (%),suspected_hallucination_count
+chunk_300_overlap_60,300,60,294,84.38,96.88,96.88,,,,,
+chunk_500_overlap_100,500,100,178,84.38,93.75,93.75,96.88,96.88,93.75,100.0,1.0

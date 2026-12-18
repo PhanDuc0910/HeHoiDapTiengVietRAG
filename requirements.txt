@@ -1,0 +1,20 @@
+# Đọc tài liệu PDF/DOCX và cắt đoạn (chunking)
+llama-index-core>=0.12.0
+pypdf>=5.0.0
+python-docx>=1.1.0
+
+# Embedding đa ngữ tiếng Việt (chạy trên CPU) và xử lý mảng số học
+sentence-transformers>=3.0.0
+numpy>=1.26.0
+
+# Vector Database (FAISS CPU)
+faiss-cpu>=1.9.0
+
+# LLM Gemini API và quản lý biến môi trường
+google-genai>=1.0.0
+python-dotenv>=1.0.0
+
+# Giao diện demo, xử lý bảng số liệu và vẽ biểu đồ báo cáo
+streamlit>=1.40.0
+pandas>=2.2.0
+matplotlib>=3.9.0

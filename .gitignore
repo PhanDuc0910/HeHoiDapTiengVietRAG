@@ -1,0 +1,21 @@
+# Biến môi trường nhạy cảm (chỉ giữ lại .env.example làm mẫu)
+.env
+.env.*
+!.env.example
+
+# Môi trường ảo & tệp biên dịch Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Chỉ mục sinh tự động (chạy lại ingest.py để tái tạo)
+index_store/*.index
+index_store/*.json
+
+# Cấu hình bí mật Streamlit (nếu dùng)
+.streamlit/secrets.toml
+
+# Tệp hệ thống
+.DS_Store
+Thumbs.db

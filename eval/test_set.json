@@ -1,0 +1,322 @@
+[
+  {
+    "id": "Q01",
+    "question": "Thời gian tối đa để sinh viên tuyển sinh từ ngày 3 tháng 5 năm 2021 trở đi hoàn thành khóa học là bao lâu?",
+    "type": "in_doc",
+    "expected_file": "quychedaotao.pdf",
+    "expected_page": "2",
+    "expected_answer_keywords": ["06 năm", "6 năm", "nhập học"]
+  },
+  {
+    "id": "Q02",
+    "question": "Sinh viên không đạt một học phần bắt buộc thì phải xử lý như thế nào?",
+    "type": "in_doc",
+    "expected_file": "quychedaotao.pdf",
+    "expected_page": "3",
+    "expected_answer_keywords": ["học lại", "tương đương", "thay thế"]
+  },
+  {
+    "id": "Q03",
+    "question": "Thời gian tổ chức hoạt động giảng dạy đối với đào tạo chính quy diễn ra trong khung giờ và các ngày nào trong tuần?",
+    "type": "in_doc",
+    "expected_file": "quychedaotao.pdf",
+    "expected_page": "3",
+    "expected_answer_keywords": ["07 giờ", "21 giờ", "thứ hai", "thứ bảy"]
+  },
+  {
+    "id": "Q04",
+    "question": "Một năm học có bao nhiêu học kỳ chính và mỗi học kỳ chính kéo dài bao nhiêu tuần lên lớp, tuần thi?",
+    "type": "in_doc",
+    "expected_file": "quychedaotao.pdf",
+    "expected_page": "6",
+    "expected_answer_keywords": ["02 học kỳ chính", "14 đến 16 tuần", "02 tuần thi"]
+  },
+  {
+    "id": "Q05",
+    "question": "Khối lượng học tập tối thiểu và tối đa sinh viên phải đăng ký trong mỗi học kỳ chính là bao nhiêu tín chỉ?",
+    "type": "in_doc",
+    "expected_file": "quychedaotao.pdf",
+    "expected_page": "7",
+    "expected_answer_keywords": ["10 tín chỉ", "27 tín chỉ"]
+  },
+  {
+    "id": "Q06",
+    "question": "Sinh viên được phép rút bớt khỏi lớp học phần đã đăng ký trong khoảng thời gian nào và có phải đóng học phí không?",
+    "type": "in_doc",
+    "expected_file": "quychedaotao.pdf",
+    "expected_page": "8",
+    "expected_answer_keywords": ["tuần thứ 03", "tuần thứ 08", "vẫn phải đóng học phí"]
+  },
+  {
+    "id": "Q07",
+    "question": "Đối với đào tạo chính quy và vừa làm vừa học, tối đa bao nhiêu phần trăm tổng khối lượng chương trình đào tạo được thực hiện trực tuyến?",
+    "type": "in_doc",
+    "expected_file": "quychedaotao.pdf",
+    "expected_page": "9",
+    "expected_answer_keywords": ["30%"]
+  },
+  {
+    "id": "Q08",
+    "question": "Số lượng sinh viên tối thiểu để thành lập một lớp học phần giáo dục đại cương, cơ sở ngành và chuyên ngành là bao nhiêu?",
+    "type": "in_doc",
+    "expected_file": "quychedaotao.pdf",
+    "expected_page": "9",
+    "expected_answer_keywords": ["60 sinh viên", "50 sinh viên", "40 sinh viên"]
+  },
+  {
+    "id": "Q09",
+    "question": "Sinh viên vắng mặt quá bao nhiêu phần trăm số giờ học lý thuyết sẽ không được dự thi kết thúc học phần và nhận điểm gì?",
+    "type": "in_doc",
+    "expected_file": "quychedaotao.pdf",
+    "expected_page": "11",
+    "expected_answer_keywords": ["30%", "điểm F"]
+  },
+  {
+    "id": "Q10",
+    "question": "Sinh viên được phúc tra, khiếu nại kết quả học tập trong vòng bao nhiêu ngày làm việc kể từ ngày công bố kết quả?",
+    "type": "in_doc",
+    "expected_file": "quychedaotao.pdf",
+    "expected_page": "11",
+    "expected_answer_keywords": ["05 ngày làm việc", "5 ngày"]
+  },
+  {
+    "id": "Q11",
+    "question": "Sinh viên có điểm thi kết thúc học phần bằng 0 thì được xử lý như thế nào?",
+    "type": "in_doc",
+    "expected_file": "quychedaotao.pdf",
+    "expected_page": "14",
+    "expected_answer_keywords": ["điểm liệt", "điểm 0"]
+  },
+  {
+    "id": "Q12",
+    "question": "Trong xếp loại điểm chữ theo thang điểm 10, điểm A và điểm F tương ứng với mức điểm nào?",
+    "type": "in_doc",
+    "expected_file": "quychedaotao.pdf",
+    "expected_page": "15",
+    "expected_answer_keywords": ["8,5 đến 10,0", "dưới 4,0"]
+  },
+  {
+    "id": "Q13",
+    "question": "Khi sinh viên đăng ký học lại các học phần đã đạt để cải thiện điểm, điểm nào sẽ được dùng để tính điểm trung bình tích lũy?",
+    "type": "in_doc",
+    "expected_file": "quychedaotao.pdf",
+    "expected_page": "16",
+    "expected_answer_keywords": ["điểm cao nhất", "không giới hạn số lần"]
+  },
+  {
+    "id": "Q14",
+    "question": "Mức điểm trung bình theo thang điểm 4 để xếp loại học lực Xuất sắc, Giỏi và Khá được quy định như thế nào?",
+    "type": "in_doc",
+    "expected_file": "quychedaotao.pdf",
+    "expected_page": "18",
+    "expected_answer_keywords": ["3,60 đến 4,00", "3,20 đến 3,59", "2,50 đến 3,19"]
+  },
+  {
+    "id": "Q15",
+    "question": "Sinh viên bị cảnh báo học tập của học kỳ nếu điểm trung bình học kỳ đạt dưới mức nào?",
+    "type": "in_doc",
+    "expected_file": "quychedaotao.pdf",
+    "expected_page": "18",
+    "expected_answer_keywords": ["0,80", "1,00"]
+  },
+  {
+    "id": "Q16",
+    "question": "Sinh viên bị buộc thôi học trong những trường hợp nào?",
+    "type": "in_doc",
+    "expected_file": "quychedaotao.pdf",
+    "expected_page": "19",
+    "expected_answer_keywords": ["lần thứ 2 liên tiếp", "vượt quá thời gian tối đa", "02 học kỳ chính liên tiếp"]
+  },
+  {
+    "id": "Q17",
+    "question": "Hạng tốt nghiệp của sinh viên có điểm trung bình tích lũy loại Xuất sắc và Giỏi sẽ bị giảm đi một mức trong trường hợp nào?",
+    "type": "in_doc",
+    "expected_file": "quychedaotao.pdf",
+    "expected_page": "21",
+    "expected_answer_keywords": ["vượt quá 5%", "kỷ luật", "cảnh cáo"]
+  },
+  {
+    "id": "Q18",
+    "question": "Sinh viên thi hộ hoặc nhờ người thi hộ sẽ bị xử lý kỷ luật ở mức nào cho lần thứ nhất và lần thứ hai?",
+    "type": "in_doc",
+    "expected_file": "quychedaotao.pdf",
+    "expected_page": "26",
+    "expected_answer_keywords": ["đình chỉ học tập 01 năm", "buộc thôi học"]
+  },
+  {
+    "id": "Q19",
+    "question": "Điểm cộng trong tuyển sinh đại học bao gồm những loại điểm nào và mức điểm tối đa của từng loại theo thang 30 là bao nhiêu?",
+    "type": "in_doc",
+    "expected_file": "quychetuyensinh.pdf",
+    "expected_page": "4",
+    "expected_answer_keywords": ["điểm thưởng", "điểm xét thưởng", "điểm khuyến khích", "3,00", "1,50"]
+  },
+  {
+    "id": "Q20",
+    "question": "Cơ sở đào tạo được sử dụng tối đa bao nhiêu phương thức tuyển sinh không bao gồm xét tuyển thẳng, cử tuyển và dự bị đại học?",
+    "type": "in_doc",
+    "expected_file": "quychetuyensinh.pdf",
+    "expected_page": "7",
+    "expected_answer_keywords": ["05 phương thức", "5 phương thức"]
+  },
+  {
+    "id": "Q21",
+    "question": "Tổng điểm cộng gồm điểm thưởng, điểm xét thưởng và điểm khuyến khích không được vượt quá bao nhiêu phần trăm thang điểm xét tuyển?",
+    "type": "in_doc",
+    "expected_file": "quychetuyensinh.pdf",
+    "expected_page": "7",
+    "expected_answer_keywords": ["10%"]
+  },
+  {
+    "id": "Q22",
+    "question": "Nguồn xét tuyển vào đại học áp dụng từ năm 2026 yêu cầu tổng điểm 03 môn thi tốt nghiệp THPT đạt tối thiểu bao nhiêu điểm?",
+    "type": "in_doc",
+    "expected_file": "quychetuyensinh.pdf",
+    "expected_page": "7",
+    "expected_answer_keywords": ["15,00 điểm", "thang điểm 30"]
+  },
+  {
+    "id": "Q23",
+    "question": "Phương thức tuyển sinh dựa trên kết quả học tập cấp THPT hoặc điểm thi tốt nghiệp THPT bắt buộc có môn nào và trọng số tối thiểu là bao nhiêu?",
+    "type": "in_doc",
+    "expected_file": "quychetuyensinh.pdf",
+    "expected_page": "8",
+    "expected_answer_keywords": ["Toán", "Ngữ văn", "1/3"]
+  },
+  {
+    "id": "Q24",
+    "question": "Mức điểm ưu tiên theo khu vực cho KV1, KV2-NT, KV2 và KV3 được quy định là bao nhiêu điểm?",
+    "type": "in_doc",
+    "expected_file": "quychetuyensinh.pdf",
+    "expected_page": "9",
+    "expected_answer_keywords": ["0,75", "0,50", "0,25", "không được tính"]
+  },
+  {
+    "id": "Q25",
+    "question": "Mức điểm ưu tiên áp dụng cho nhóm đối tượng chính sách UT1 và UT2 là bao nhiêu điểm?",
+    "type": "in_doc",
+    "expected_file": "quychetuyensinh.pdf",
+    "expected_page": "9",
+    "expected_answer_keywords": ["2,00 điểm", "1,00 điểm"]
+  },
+  {
+    "id": "Q26",
+    "question": "Điểm ưu tiên đối với thí sinh đạt tổng điểm từ 22,50 trở lên theo thang 30 được tính theo công thức nào?",
+    "type": "in_doc",
+    "expected_file": "quychetuyensinh.pdf",
+    "expected_page": "10",
+    "expected_answer_keywords": ["30 - Tổng điểm", "7,50", "Mức điểm ưu tiên"]
+  },
+  {
+    "id": "Q27",
+    "question": "Thí sinh đạt giải nhất, nhì, ba kỳ thi chọn học sinh giỏi quốc gia được xét tuyển thẳng nếu thời gian đạt giải không quá bao nhiêu năm?",
+    "type": "in_doc",
+    "expected_file": "quychetuyensinh.pdf",
+    "expected_page": "10",
+    "expected_answer_keywords": ["03 năm", "3 năm"]
+  },
+  {
+    "id": "Q28",
+    "question": "Thí sinh đã có giấy báo trúng tuyển được bảo lưu kết quả trúng tuyển trong những trường hợp nào và thời gian tối đa là bao lâu?",
+    "type": "in_doc",
+    "expected_file": "quychetuyensinh.pdf",
+    "expected_page": "15",
+    "expected_answer_keywords": ["nghĩa vụ quân sự", "bệnh nặng", "tai nạn", "36 tháng"]
+  },
+  {
+    "id": "Q29",
+    "question": "Thí sinh được đăng ký tối đa bao nhiêu nguyện vọng xét tuyển đại học và chương trình đào tạo giáo viên chỉ xét ở những thứ tự nguyện vọng nào?",
+    "type": "in_doc",
+    "expected_file": "quychetuyensinh.pdf",
+    "expected_page": "18",
+    "expected_answer_keywords": ["15 nguyện vọng", "01 đến 05"]
+  },
+  {
+    "id": "Q30",
+    "question": "Trường hợp nhiều thí sinh có cùng điểm xét ở cuối danh sách thì thứ tự xét ưu tiên được xác định như thế nào?",
+    "type": "in_doc",
+    "expected_file": "quychetuyensinh.pdf",
+    "expected_page": "19",
+    "expected_answer_keywords": ["điểm cộng thấp hơn", "thứ tự ưu tiên nguyện vọng cao hơn"]
+  },
+  {
+    "id": "Q31",
+    "question": "Trong mỗi đợt xét tuyển bổ sung, thời gian từ khi công bố phương án đến khi bắt đầu xét tuyển phải tối thiểu bao nhiêu ngày?",
+    "type": "in_doc",
+    "expected_file": "quychetuyensinh.pdf",
+    "expected_page": "21",
+    "expected_answer_keywords": ["10 ngày"]
+  },
+  {
+    "id": "Q32",
+    "question": "Theo Phụ lục I về Khu vực ưu tiên, những địa phương nào thuộc Khu vực 3 (KV3)?",
+    "type": "in_doc",
+    "expected_file": "quychetuyensinh.pdf",
+    "expected_page": "26",
+    "expected_answer_keywords": ["phường", "thành phố trực thuộc Trung ương"]
+  },
+  {
+    "id": "Q33",
+    "question": "Mức học phí một tín chỉ ngành Công nghệ thông tin tại Trường Đại học Công nghiệp Hà Nội năm học 2026 là bao nhiêu tiền?",
+    "type": "out_of_doc",
+    "expected_file": null,
+    "expected_page": null,
+    "expected_answer_keywords": ["không tìm thấy"]
+  },
+  {
+    "id": "Q34",
+    "question": "Mức học bổng khuyến khích học tập loại Xuất sắc tại Trường Đại học Công nghiệp Hà Nội là bao nhiêu triệu đồng mỗi học kỳ?",
+    "type": "out_of_doc",
+    "expected_file": null,
+    "expected_page": null,
+    "expected_answer_keywords": ["không tìm thấy"]
+  },
+  {
+    "id": "Q35",
+    "question": "Điểm chuẩn trúng tuyển ngành Trí tuệ nhân tạo của Trường Đại học Công nghiệp Hà Nội năm 2025 là bao nhiêu điểm?",
+    "type": "out_of_doc",
+    "expected_file": null,
+    "expected_page": null,
+    "expected_answer_keywords": ["không tìm thấy"]
+  },
+  {
+    "id": "Q36",
+    "question": "Lịch nghỉ Tết Nguyên đán năm 2026 của sinh viên Trường Đại học Công nghiệp Hà Nội kéo dài bao nhiêu ngày?",
+    "type": "out_of_doc",
+    "expected_file": null,
+    "expected_page": null,
+    "expected_answer_keywords": ["không tìm thấy"]
+  },
+  {
+    "id": "Q37",
+    "question": "Sinh viên cần chứng chỉ IELTS tối thiểu bao nhiêu điểm để được miễn học phần Tiếng Anh tại Trường Đại học Công nghiệp Hà Nội?",
+    "type": "out_of_doc",
+    "expected_file": null,
+    "expected_page": null,
+    "expected_answer_keywords": ["không tìm thấy"]
+  },
+  {
+    "id": "Q38",
+    "question": "Địa chỉ ký túc xá khu B của Trường Đại học Công nghiệp Hà Nội và tiền phòng mỗi tháng là bao nhiêu?",
+    "type": "out_of_doc",
+    "expected_file": null,
+    "expected_page": null,
+    "expected_answer_keywords": ["không tìm thấy"]
+  },
+  {
+    "id": "Q39",
+    "question": "Số điện thoại đường dây nóng của Phòng Công tác Sinh viên Trường Đại học Công nghiệp Hà Nội là số nào?",
+    "type": "out_of_doc",
+    "expected_file": null,
+    "expected_page": null,
+    "expected_answer_keywords": ["không tìm thấy"]
+  },
+  {
+    "id": "Q40",
+    "question": "Chương trình đào tạo ngành Khoa học máy tính tại Trường Đại học Công nghiệp Hà Nội yêu cầu tổng cộng chính xác bao nhiêu tín chỉ để tốt nghiệp?",
+    "type": "out_of_doc",
+    "expected_file": null,
+    "expected_page": null,
+    "expected_answer_keywords": ["không tìm thấy"]
+  }
+]
